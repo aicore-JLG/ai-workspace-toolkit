@@ -180,7 +180,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "b3a10dcd49ad60265e4971e15a34b9c14902c170e0e06c306bdd4093cbb023ce"
+      "sha256": "ff308d2b9b241ee41462d0809538d441cba228320cba7b8abdcc16a26fa08f92"
     },
     {
       "path": "SESSION-STATE.md",
@@ -324,7 +324,7 @@
     },
     {
       "path": "docs/TOOLS.md",
-      "sha256": "13975b1208b07fea61db74ac7c08c5bc56756e97f063d29bba8b2f3bd93e0a10"
+      "sha256": "8860d19c734594c4be7ebe32b718c318defbc8f9ef60976f45da40952f9f94be"
     },
     {
       "path": "docs/VALIDATION.md",

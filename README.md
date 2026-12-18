@@ -172,7 +172,7 @@ Use `python3` if that is your system's command. Creation/compaction preview firs
 
 ## Bring your own tools
 
-[TOOLS.md](docs/TOOLS.md) covers core prerequisites. The [integration directory](integrations/README.md) adds ECC, Vercel Skills, Anthropic skill-creator, SkillSpector, Basic Memory, Claude.md Management, skilled, Agent Reach, AgentShield, agent-cleanup, Claude-Mem, Desloppify, Skill Eval Harness, code-simplifier, Superpowers and Doppler. Optional executable dependencies are not included in the ZIP; selected skill source is. Core examples work offline; online research sends queries to configured services.
+[TOOLS.md](docs/TOOLS.md) covers core prerequisites and the 18 December 2026 review of newer public tools. Nothing from that review was installed. The [integration directory](integrations/README.md) adds ECC, Vercel Skills, Anthropic skill-creator, SkillSpector, Basic Memory, Claude.md Management, skilled, Agent Reach, AgentShield, agent-cleanup, Claude-Mem, Desloppify, Skill Eval Harness, code-simplifier, Superpowers and Doppler. Optional executable dependencies are not included in the ZIP; selected skill source is. Core examples work offline; online research sends queries to configured services.
 
 Start with the core. When a particular task needs an integration:
 

@@ -38,3 +38,16 @@ After your own installation, follow upstream setup/health checks and enable only
 Use the publisher's current official documentation, confirm exact package/repository, inspect permissions/licence and install only what you need. This release embeds no third-party installer, remote asset, owner endpoint or external document dependency.
 
 Public research sends your chosen queries to external services. Do not include private client information, unreleased plans or confidential source text.
+
+## Reviewed 18 December 2026
+
+Public repositories were read and not installed. This review does not replace the core skills, and it does not turn an optional integration into an always-on pack.
+
+| Candidate | Decision |
+|---|---|
+| walidboulanouar/freefall | A separate screen app for clicking through real software. It is not the coder, and it is not part of this kit. The Windows build reviewed that day was an unsigned preview. Keep client files and secrets off that screen. |
+| QwinkleTee/fastsh | One Windows command helper worth a measured trial, with hooks off. It is not a sandbox. Check the published checksum before running it. |
+| rtk-ai/rtk | The same command-compression job as fastsh, aimed at Claude. Do not run both. Two compressors can hide the line that shows a pass or a fail. Try fastsh first. |
+| ECC, 100x, the full superpowers set, unprompted, nonhuman, Omega, Graphify, Atlas, microsoft/FreeHand | Not added as extra always-on context. ECC and superpowers stay the optional integrations already listed. Load one when a task needs it. A thinner context leaves more of the model for the work. FreeHand had no sandbox and no native Windows build. |
+
+Star counts and licences were taken from GitHub on that date. They will go stale. Read the current licence before any install.
