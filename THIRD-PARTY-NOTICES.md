@@ -18,5 +18,7 @@ Bundled source belongs to its upstream authors. Original licence files are retai
 - code-simplifier: https://github.com/anthropics/claude-plugins-official at `df9699a55c56707e9948a32951ea356638ea8519`; Apache-2.0; selected source included under integrations/vendor/code-simplifier.
 - superpowers: https://github.com/obra/superpowers at `22f0b463e7a5e579904dd6211a520321035526f7`; MIT; selected source included under integrations/vendor/superpowers.
 - doppler: https://github.com/DopplerHQ/cli at `4af248f8626b13da8fef4e307c6e2377d124a287`; Apache-2.0; external integration only, no upstream implementation redistributed.
+- impeccable: https://github.com/pbakaus/impeccable version 4.8.2; Apache-2.0; included under `.claude/skills/impeccable` and `.agents/skills/impeccable`.
+- unslop: https://github.com/heydamir/unslop at `620163e` (2026-11-15); CC BY 4.0; Damir Sokolovsky; included under `.claude/skills/unslop` and `.agents/skills/unslop`.
 
 Desloppify remains an external integration because of its custom licence. Basic Memory is separately installed under its upstream AGPL terms. Package installs have their own dependency notices. Review the selected version's terms before redistributing a personalised workspace.

@@ -1,6 +1,6 @@
 # Integration directory
 
-These 16 optional integration routes extend the [15 included core skills](../README.md#the-15-included-skills). Selected upstream sources are available offline; complete runtimes, dependencies and account setup are separate. Start with the core and add a tool only when a task needs it.
+These 16 optional integration routes extend the [18 included core skills](../README.md#the-18-included-skills). Selected upstream sources are available offline; complete runtimes, dependencies and account setup are separate. Start with the core and add a tool only when a task needs it.
 
 Built-in memory, handoff and user-activated [Learn mode](../workflows/learn-mode.md) need none of these services. Learn mode is part of this kit, not an installed VibeWise plugin or a seventeenth integration. Agent Search is also a built-in helper; Agent Reach is the separate optional research integration below.
 

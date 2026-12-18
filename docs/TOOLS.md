@@ -51,3 +51,9 @@ Public repositories were read and not installed. This review does not replace th
 | ECC, 100x, the full superpowers set, unprompted, nonhuman, Omega, Graphify, Atlas, microsoft/FreeHand | Not added as extra always-on context. ECC and superpowers stay the optional integrations already listed. Load one when a task needs it. A thinner context leaves more of the model for the work. FreeHand had no sandbox and no native Windows build. |
 
 Star counts and licences were taken from GitHub on that date. They will go stale. Read the current licence before any install.
+
+## Added after that review
+
+`gws-workspace` is a global skill. The person signs in on their own machine. The skill stores no account and no path.
+
+`impeccable` and `unslop` sit on the web-design shelf. Open one when that job matches. They are not loaded into every session. Unslop keeps its CC BY 4.0 credit. Impeccable is Apache-2.0.

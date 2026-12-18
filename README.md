@@ -72,7 +72,7 @@ If your AI has no local file access, use the templates manually. Python is optio
 
 For implementation detail see [foundation](docs/FOUNDATION.md), [security boundaries](docs/SECURITY-BOUNDARIES.md) and [capability map](docs/CAPABILITIES.md).
 
-## The 15 included skills
+## The 18 included skills
 
 The same core workflows are supplied in `.agents/skills/` for Codex and `.claude/skills/` for Claude. Read only the skill needed for the task. These instructions guide the host; they do not install the optional services named below.
 
@@ -93,6 +93,9 @@ The same core workflows are supplied in `.agents/skills/` for Codex and `.claude
 | `browser-review` | Guide real browser checks against meaningful acceptance criteria. |
 | `integration-manager` | Inspect, set up and activate selected integrations with review gates. |
 | `doppler` | Guide explicit, scoped secret injection when the user configures Doppler. |
+| `gws-workspace` | Use Google Drive, Gmail, Calendar, Docs, Sheets, Slides, or Tasks after the person signs in on their own machine. Stores no account and no path. |
+| `impeccable` | Web-design shelf. Layout, type, and usability. Open it only for that job. |
+| `unslop` | Web-design shelf. Restyle a screen that looks generated. Open it only for that job. Credit stays with the skill. |
 
 Core memory, handoff and Learn mode work without a third-party memory plugin. The [16 integration routes](integrations/README.md) are optional extensions, not 16 more services running in the background. Learn mode is an original included workflow inspired by VibeWise; the VibeWise plugin is not installed.
 
